@@ -6,6 +6,32 @@
     <items xsi:type="form:FormGroup">
       <name>Группа1</name>
       <id>7</id>
+      <items xsi:type="form:Decoration">
+        <name>ПричинаПодтверждения</name>
+        <id>136</id>
+        <title>
+          <key>ru</key>
+          <value>Выполнение кода требует подтверждения.</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <textColor xsi:type="core:ColorRef">
+          <color>Style.ТекстСправочнойНадписи_Ei</color>
+        </textColor>
+        <font xsi:type="core:FontRef">
+          <font>Style.NormalTextFont</font>
+          <italic>true</italic>
+        </font>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
       <items xsi:type="form:FormField">
         <name>HTML_Алгоритм</name>
         <id>131</id>
@@ -40,7 +66,7 @@
         <extInfo xsi:type="form:HtmlFieldExtInfo">
           <handlers>
             <event>DocumentComplete</event>
-            <name>ДокументСформирован_ПолеФормыПолеHTMLДокумента</name>
+            <name>РедакторДокументСформирован</name>
           </handlers>
           <handlers>
             <event>OnClick</event>
@@ -303,6 +329,20 @@
     </edit>
   </attributes>
   <attributes>
+    <name>МеткиПодтверждения</name>
+    <id>14</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
     <name>РежимРедактора</name>
     <title>
       <key>ru</key>
@@ -397,6 +437,17 @@
       <types>String</types>
       <stringQualifiers/>
     </valueType>
+  </parameters>
+  <parameters>
+    <name>ПричинаПодтверждения</name>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+  </parameters>
+  <parameters>
+    <name>КонструкцииПодтверждения</name>
+    <valueType/>
   </parameters>
   <commandInterface>
     <navigationPanel/>
